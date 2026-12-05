@@ -61,5 +61,11 @@ _KiCad: a schematic (`.kicad_sch`) traced from each electrical drawing, the modu
 
 - [M7000.kicad_sym](KICAD/M7000.kicad_sym)
 
+<!-- mechanical: tools/mech_parts.py -->
+## Mechanical parts
+
+1 custom Metal Shop parts (panels, covers, brackets, lenses, standoffs): [MECHANICAL/README.md](MECHANICAL/README.md).
+<!-- /mechanical -->
+
 ---
 Archive: Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)

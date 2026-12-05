@@ -1,0 +1,13 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "7000-017-1",
+   "name": "Belt Clip",
+   "catalogue": "Belt Clip",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "7000 Series"
+  }
+ ]
+}
